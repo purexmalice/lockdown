@@ -1,6 +1,6 @@
 # Lockdown
 
-A free skill that walks a regular person through locking down their own phone and accounts, one small step at a time.
+A free AI guide that walks you through securing your phone, computer and email, one small step at a time: updates, two-step sign-in, passkeys, a password manager and SIM-swap protection. No tech skills needed. Works in ChatGPT, Claude or any chat.
 
 ## What it does
 
