@@ -1,0 +1,6 @@
+Here's Lockdown. It walks you through locking down your phone, your email and your phone number, one small step at a time.
+
+It never asks for your passwords or codes.
+
+[Button: Get Lockdown -> electrichead.ai/get/lock?src=dm]
+Here it is. The page shows you how to use it in ChatGPT, Claude or most other AI chats. On your phone? Use the copy and paste version on the page.

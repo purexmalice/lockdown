@@ -2,6 +2,12 @@
 
 A free AI guide that walks you through securing your phone, computer and email, one small step at a time: updates, two-step sign-in, passkeys, a password manager and SIM-swap protection. No tech skills needed. Works in ChatGPT, Claude or any chat.
 
+It's plain text. Your AI walks you through it, it never asks for your passwords and never needs them, and you change every setting yourself.
+
+## Who made this
+
+Electric Head, electrichead.ai. It's free. Every word is public in this repo.
+
 ## What it does
 
 You tell it your phone, computer and email. Then it gives you one step per message, and waits until you say "done".
@@ -23,10 +29,6 @@ At the end you get a checklist of what's done and what you skipped.
 - It can't fix problems inside your bank's or an app's own security. Those get fixed by the company, through updates.
 - It can't make you safe. It makes the common attacks harder. No single setting stops a SIM swap or a scam by itself.
 - It doesn't sign in for you, click anything for you or look at your accounts. You do each step yourself.
-
-## About this file
-
-A free, plain text guide from Electric Head. No code, nothing to install, no access to your accounts. `lockdown/SKILL.md` carries the same note at the top.
 
 ## Install
 
