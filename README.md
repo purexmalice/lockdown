@@ -24,6 +24,10 @@ At the end you get a checklist of what's done and what you skipped.
 - It can't make you safe. It makes the common attacks harder. No single setting stops a SIM swap or a scam by itself.
 - It doesn't sign in for you, click anything for you or look at your accounts. You do each step yourself.
 
+## About this file
+
+A free, plain text guide from Electric Head. No code, nothing to install, no access to your accounts. `lockdown/SKILL.md` carries the same note at the top.
+
 ## Install
 
 Fastest route for any AI: copy `lockdown-prompt.txt`, paste it into a new chat, and send. That's it.
