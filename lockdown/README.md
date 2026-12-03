@@ -20,7 +20,7 @@ At the end you get a checklist of what's done and what you skipped.
 ## What it doesn't do
 
 - It never asks for your passwords, codes or PINs, and it never needs them. If you paste one by mistake, it tells you what to do next.
-- It doesn't sign in for you, click anything for you or look at your accounts. You change every setting yourself.
+- It never signs in for you or types your passwords and codes. In a plain chat you change every setting yourself. If your agent can use your computer, it makes the changes with you and hands every password, code and payment screen back to you.
 - It can't fix problems inside your bank's or an app's own security. Those get fixed by the company.
 - It can't make you safe. It makes the common attacks harder.
 
